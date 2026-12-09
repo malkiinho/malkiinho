@@ -1,4 +1,4 @@
-## 🚀 Wybrane projekty
+##  Wybrane projekty
  
 | Projekt | Opis | Technologie |
 |---|---|---|
