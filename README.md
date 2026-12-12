@@ -3,8 +3,8 @@
 | Project | Description | Tech |
 |---|---|---|
 | **[Kwita](https://github.com/malkiinho/Kwita)** | Web app for splitting shared expenses in a group. Equal or custom splits, balances, and suggested transfers (greedy algorithm, at most n−1 payments). | React, GraphQL, Node.js, PostgreSQL, JWT |
-| **[salFit](https://github.com/SliceOf314159/salFit)** | Management system for gyms and fitness studios. Educational project. | Java, JavaFX, JUnit |
-| **[FaceAttend](https://github.com/malkiinho/FaceAttend)** | Student attendance system: real-time face recognition from a camera, automatic attendance logging with date and time, new student enrollment, attendance statistics, and manual correction by the instructor. | Java, Maven, relational DB |
+| **[salFit](https://github.com/SliceOf314159/salFit)** | Gym management system developed in Java and JavaFX, featuring member management, trainer scheduling, fitness class reservations and membership administration. | Java, JavaFX, JUnit |
+| **[FaceAttend](https://github.com/malkiinho/FaceAttend)** |Java-based attendance management system featuring real-time face recognition with OpenCV and LBPH. Supports automated attendance logging, student registration, attendance analytics, and manual record management. Built using Java, JavaFX, Maven, and MySQL. | Java, Maven, relational DB |
 | **[MechXApp](https://github.com/malkiinho/MechXApp)** | Application for a mechanical workshop with views for employees and supervisors. | C++ |
 
 <h3 align="left">Languages and Tools:</h3>
